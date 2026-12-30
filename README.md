@@ -1,2 +1,2 @@
 # training-platform2
-To control training and nutrition
+You enter with the Strava username or password and then it gathers your data from a selected period of time and it automatically add the new activity once they are uploaded on Strava. It deployes useful data analysis such as training load and andament. And using AI it develops an interactive nutrition plan based on what are you aiming at based on calories, micronutrient, macronutrient. You can add what you eat during the day with AI help and it helps to track all and suggest how to improve
